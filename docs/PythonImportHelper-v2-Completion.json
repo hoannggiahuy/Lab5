@@ -1,0 +1,873 @@
+[
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "csv",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "csv",
+        "description": "csv",
+        "detail": "csv",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Optional",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "io",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "io",
+        "description": "io",
+        "detail": "io",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "FastAPI",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "UploadFile",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "File",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTTPException",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "Query",
+        "importPath": "fastapi",
+        "description": "fastapi",
+        "isExtraImport": true,
+        "detail": "fastapi",
+        "documentation": {}
+    },
+    {
+        "label": "HTMLResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "StreamingResponse",
+        "importPath": "fastapi.responses",
+        "description": "fastapi.responses",
+        "isExtraImport": true,
+        "detail": "fastapi.responses",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "UnidentifiedImageError",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "ImageDraw",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "ImageFont",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "AnomalyRequest",
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "isExtraImport": true,
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "ForecastRequest",
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "isExtraImport": true,
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "RiskRequest",
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "isExtraImport": true,
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "detect_anomaly_rule",
+        "importPath": "app.sensor_inference",
+        "description": "app.sensor_inference",
+        "isExtraImport": true,
+        "detail": "app.sensor_inference",
+        "documentation": {}
+    },
+    {
+        "label": "forecast_moving_average",
+        "importPath": "app.sensor_inference",
+        "description": "app.sensor_inference",
+        "isExtraImport": true,
+        "detail": "app.sensor_inference",
+        "documentation": {}
+    },
+    {
+        "label": "risk_from_forecast",
+        "importPath": "app.sensor_inference",
+        "description": "app.sensor_inference",
+        "isExtraImport": true,
+        "detail": "app.sensor_inference",
+        "documentation": {}
+    },
+    {
+        "label": "VisionClassifier",
+        "importPath": "app.vision_inference",
+        "description": "app.vision_inference",
+        "isExtraImport": true,
+        "detail": "app.vision_inference",
+        "documentation": {}
+    },
+    {
+        "label": "append_csv_log",
+        "importPath": "app.logging_utils",
+        "description": "app.logging_utils",
+        "isExtraImport": true,
+        "detail": "app.logging_utils",
+        "documentation": {}
+    },
+    {
+        "label": "BaseModel",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "Field",
+        "importPath": "pydantic",
+        "description": "pydantic",
+        "isExtraImport": true,
+        "detail": "pydantic",
+        "documentation": {}
+    },
+    {
+        "label": "math",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "math",
+        "description": "math",
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "mean",
+        "importPath": "statistics",
+        "description": "statistics",
+        "isExtraImport": true,
+        "detail": "statistics",
+        "documentation": {}
+    },
+    {
+        "label": "pstdev",
+        "importPath": "statistics",
+        "description": "statistics",
+        "isExtraImport": true,
+        "detail": "statistics",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "urlretrieve",
+        "importPath": "urllib.request",
+        "description": "urllib.request",
+        "isExtraImport": true,
+        "detail": "urllib.request",
+        "documentation": {}
+    },
+    {
+        "label": "TestClient",
+        "importPath": "fastapi.testclient",
+        "description": "fastapi.testclient",
+        "isExtraImport": true,
+        "detail": "fastapi.testclient",
+        "documentation": {}
+    },
+    {
+        "label": "TestClient",
+        "importPath": "fastapi.testclient",
+        "description": "fastapi.testclient",
+        "isExtraImport": true,
+        "detail": "fastapi.testclient",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "importPath": "app.main",
+        "description": "app.main",
+        "isExtraImport": true,
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "importPath": "app.main",
+        "description": "app.main",
+        "isExtraImport": true,
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "append_csv_log",
+        "kind": 2,
+        "importPath": "app.logging_utils",
+        "description": "app.logging_utils",
+        "peekOfCode": "def append_csv_log(path: str | Path, row: Dict[str, Any]) -> None:\n    path = Path(path)\n    path.parent.mkdir(parents=True, exist_ok=True)\n    data = {\"timestamp_utc\": datetime.now(timezone.utc).isoformat(), **row}\n    exists = path.exists()\n    with path.open(\"a\", newline=\"\", encoding=\"utf-8\") as f:\n        writer = csv.DictWriter(f, fieldnames=list(data.keys()))\n        if not exists:\n            writer.writeheader()\n        writer.writerow(data)",
+        "detail": "app.logging_utils",
+        "documentation": {}
+    },
+    {
+        "label": "root",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def root():\n    return {\n        \"service\": \"Lab 5 Dockerized Multi-Model AIoT Inference Service\",\n        \"docs\": \"/docs\",\n        \"image_upload_demo\": \"/classify-image-demo\",\n        \"endpoints\": [\n            \"/health\", \"/model-info\", \"/detect-anomaly\", \"/forecast\", \"/predict-risk\",\n            \"/vision/model-info\", \"/classify-image\", \"/classify-image-annotated\", \"/classify-image-demo\"\n        ]\n    }",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "health",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def health():\n    return {\n        \"service_status\": \"ok\",\n        \"model_dir\": MODEL_DIR,\n        \"output_dir\": OUTPUT_DIR,\n        \"vision_model_loaded\": vision_model.loaded\n    }\n@app.get(\"/model-info\")\ndef model_info():\n    return {",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "model_info",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def model_info():\n    return {\n        \"service_type\": \"multi_model_aiot_inference\",\n        \"sensor_models\": {\n            \"anomaly\": \"zscore_fallback_v1\",\n            \"forecast\": \"moving_average_baseline_v1\"\n        },\n        \"vision_model\": vision_model.info(),\n        \"model_format_learning_path\": [\n            \"Start with framework-native models: PyTorch .pt/.pth and TensorFlow .keras/SavedModel.\",",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "detect_anomaly",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def detect_anomaly(payload: AnomalyRequest):\n    result = detect_anomaly_rule(payload.current_value, payload.recent_values, payload.threshold_z)\n    append_csv_log(Path(OUTPUT_DIR) / \"service_log.csv\", {\n        \"endpoint\": \"/detect-anomaly\",\n        \"target\": payload.target,\n        \"status\": \"ok\",\n        \"summary\": result[\"event\"][\"severity\"]\n    })\n    return result\n@app.post(\"/forecast\")",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "forecast",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def forecast(payload: ForecastRequest):\n    try:\n        result = forecast_moving_average(payload.recent_values, payload.horizon_minutes)\n    except ValueError as exc:\n        raise HTTPException(status_code=400, detail=str(exc))\n    append_csv_log(Path(OUTPUT_DIR) / \"service_log.csv\", {\n        \"endpoint\": \"/forecast\",\n        \"target\": payload.target,\n        \"status\": \"ok\",\n        \"summary\": result[\"model_output\"][\"predicted_value\"]",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "predict_risk",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def predict_risk(payload: RiskRequest):\n    result = risk_from_forecast(payload.predicted_value, payload.warning_threshold, payload.high_threshold)\n    append_csv_log(Path(OUTPUT_DIR) / \"service_log.csv\", {\n        \"endpoint\": \"/predict-risk\",\n        \"target\": payload.target,\n        \"status\": \"ok\",\n        \"summary\": result[\"decision\"][\"risk_level\"]\n    })\n    return result\n@app.get(\"/vision/model-info\")",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "vision_model_info",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def vision_model_info():\n    return vision_model.info()\n@app.post(\"/classify-image\")\nasync def classify_image(file: UploadFile = File(...), top_k: int = Query(default=5, ge=1, le=10)):\n    if not vision_model.loaded:\n        raise HTTPException(status_code=503, detail=vision_model.info())\n    _, image = await _read_image_upload(file)\n    try:\n        result = vision_model.classify(image, top_k=top_k)\n    except RuntimeError as exc:",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "classify_image_demo",
+        "kind": 2,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "def classify_image_demo():\n    return \"\"\"\n<!DOCTYPE html>\n<html lang=\"vi\">\n<head>\n  <mecharset=\"UTF-8\" />\n  <title>Lab 5 - Image Classification UI</title>\n  <style>\n    :root { --blue:#0b3a75; --orange:#f28c28; --light:#f6f8fb; --border:#d8dee9; }\n    body { font-family: Arial, sans-serif; max-width: 1080px; margin: 28px auto; line-height: 1.45; color:#1f2937; }",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL_DIR",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "MODEL_DIR = os.getenv(\"MODEL_DIR\", \"models\")\nOUTPUT_DIR = os.getenv(\"OUTPUT_DIR\", \"outputs\")\nVISION_MODEL_PATH = os.getenv(\"VISION_MODEL_PATH\", \"models/vision/squeezenet1.1-7.onnx\")\nVISION_LABELS_PATH = os.getenv(\"VISION_LABELS_PATH\", \"models/vision/imagenet_classes.txt\")\nMAX_UPLOAD_BYTES = int(os.getenv(\"MAX_UPLOAD_BYTES\", str(5 * 1024 * 1024)))\napp = FastAPI(\n    title=\"Lab 5 - Dockerized Multi-Model AIoT Inference Service\",\n    version=\"1.1.0\",\n    description=(\n        \"AIoT inference service with sensor endpoints, a lightweight ONNX vision model, \"",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "OUTPUT_DIR",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "OUTPUT_DIR = os.getenv(\"OUTPUT_DIR\", \"outputs\")\nVISION_MODEL_PATH = os.getenv(\"VISION_MODEL_PATH\", \"models/vision/squeezenet1.1-7.onnx\")\nVISION_LABELS_PATH = os.getenv(\"VISION_LABELS_PATH\", \"models/vision/imagenet_classes.txt\")\nMAX_UPLOAD_BYTES = int(os.getenv(\"MAX_UPLOAD_BYTES\", str(5 * 1024 * 1024)))\napp = FastAPI(\n    title=\"Lab 5 - Dockerized Multi-Model AIoT Inference Service\",\n    version=\"1.1.0\",\n    description=(\n        \"AIoT inference service with sensor endpoints, a lightweight ONNX vision model, \"\n        \"and a simple browser UI for image upload.\"",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "VISION_MODEL_PATH",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "VISION_MODEL_PATH = os.getenv(\"VISION_MODEL_PATH\", \"models/vision/squeezenet1.1-7.onnx\")\nVISION_LABELS_PATH = os.getenv(\"VISION_LABELS_PATH\", \"models/vision/imagenet_classes.txt\")\nMAX_UPLOAD_BYTES = int(os.getenv(\"MAX_UPLOAD_BYTES\", str(5 * 1024 * 1024)))\napp = FastAPI(\n    title=\"Lab 5 - Dockerized Multi-Model AIoT Inference Service\",\n    version=\"1.1.0\",\n    description=(\n        \"AIoT inference service with sensor endpoints, a lightweight ONNX vision model, \"\n        \"and a simple browser UI for image upload.\"\n    )",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "VISION_LABELS_PATH",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "VISION_LABELS_PATH = os.getenv(\"VISION_LABELS_PATH\", \"models/vision/imagenet_classes.txt\")\nMAX_UPLOAD_BYTES = int(os.getenv(\"MAX_UPLOAD_BYTES\", str(5 * 1024 * 1024)))\napp = FastAPI(\n    title=\"Lab 5 - Dockerized Multi-Model AIoT Inference Service\",\n    version=\"1.1.0\",\n    description=(\n        \"AIoT inference service with sensor endpoints, a lightweight ONNX vision model, \"\n        \"and a simple browser UI for image upload.\"\n    )\n)",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_UPLOAD_BYTES",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "MAX_UPLOAD_BYTES = int(os.getenv(\"MAX_UPLOAD_BYTES\", str(5 * 1024 * 1024)))\napp = FastAPI(\n    title=\"Lab 5 - Dockerized Multi-Model AIoT Inference Service\",\n    version=\"1.1.0\",\n    description=(\n        \"AIoT inference service with sensor endpoints, a lightweight ONNX vision model, \"\n        \"and a simple browser UI for image upload.\"\n    )\n)\nvision_model = VisionClassifier(VISION_MODEL_PATH, VISION_LABELS_PATH)",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "app",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "app = FastAPI(\n    title=\"Lab 5 - Dockerized Multi-Model AIoT Inference Service\",\n    version=\"1.1.0\",\n    description=(\n        \"AIoT inference service with sensor endpoints, a lightweight ONNX vision model, \"\n        \"and a simple browser UI for image upload.\"\n    )\n)\nvision_model = VisionClassifier(VISION_MODEL_PATH, VISION_LABELS_PATH)\ndef _decode_uploaded_image(file_bytes: bytes) -> Image.Image:",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "vision_model",
+        "kind": 5,
+        "importPath": "app.main",
+        "description": "app.main",
+        "peekOfCode": "vision_model = VisionClassifier(VISION_MODEL_PATH, VISION_LABELS_PATH)\ndef _decode_uploaded_image(file_bytes: bytes) -> Image.Image:\n    try:\n        return Image.open(io.BytesIO(file_bytes)).convert(\"RGB\")\n    except UnidentifiedImageError:\n        raise HTTPException(status_code=400, detail=\"Cannot decode image. Please upload a valid image file.\")\nasync def _read_image_upload(file: UploadFile) -> tuple[bytes, Image.Image]:\n    if file.content_type and not file.content_type.startswith(\"image/\"):\n        raise HTTPException(status_code=400, detail=\"Uploaded file must be an image.\")\n    content = await file.read()",
+        "detail": "app.main",
+        "documentation": {}
+    },
+    {
+        "label": "TelemetryPoint",
+        "kind": 6,
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "peekOfCode": "class TelemetryPoint(BaseModel):\n    timestamp: Optional[str] = Field(default=None, description=\"ISO timestamp if available\")\n    value: float = Field(..., description=\"Main sensor value\")\n    temperature: Optional[float] = None\n    humidity: Optional[float] = None\n    co2: Optional[float] = None\nclass AnomalyRequest(BaseModel):\n    target: str = \"temperature\"\n    current_value: float\n    recent_values: List[float] = Field(default_factory=list)",
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "AnomalyRequest",
+        "kind": 6,
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "peekOfCode": "class AnomalyRequest(BaseModel):\n    target: str = \"temperature\"\n    current_value: float\n    recent_values: List[float] = Field(default_factory=list)\n    threshold_z: float = 2.5\nclass ForecastRequest(BaseModel):\n    target: str = \"co2\"\n    recent_values: List[float]\n    horizon_minutes: int = 15\n    model_version: str = \"moving_average_baseline_v1\"",
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "ForecastRequest",
+        "kind": 6,
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "peekOfCode": "class ForecastRequest(BaseModel):\n    target: str = \"co2\"\n    recent_values: List[float]\n    horizon_minutes: int = 15\n    model_version: str = \"moving_average_baseline_v1\"\nclass RiskRequest(BaseModel):\n    target: str = \"co2\"\n    predicted_value: float\n    warning_threshold: float = 1000.0\n    high_threshold: float = 1200.0",
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "RiskRequest",
+        "kind": 6,
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "peekOfCode": "class RiskRequest(BaseModel):\n    target: str = \"co2\"\n    predicted_value: float\n    warning_threshold: float = 1000.0\n    high_threshold: float = 1200.0\nclass PredictionItem(BaseModel):\n    rank: int\n    class_id: int\n    class_name: str\n    confidence: float",
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "PredictionItem",
+        "kind": 6,
+        "importPath": "app.schemas",
+        "description": "app.schemas",
+        "peekOfCode": "class PredictionItem(BaseModel):\n    rank: int\n    class_id: int\n    class_name: str\n    confidence: float",
+        "detail": "app.schemas",
+        "documentation": {}
+    },
+    {
+        "label": "detect_anomaly_rule",
+        "kind": 2,
+        "importPath": "app.sensor_inference",
+        "description": "app.sensor_inference",
+        "peekOfCode": "def detect_anomaly_rule(current_value: float, recent_values: List[float], threshold_z: float = 2.5) -> Dict[str, Any]:\n    \"\"\"Simple fallback anomaly logic for deployment lab.\n    This is intentionally not a strong anomaly model. It keeps Lab 5 focused\n    on inference service packaging; Lab 3 already covered the anomaly model.\n    \"\"\"\n    if len(recent_values) < 3:\n        score = 0.0\n        is_anomaly = False\n        explanation = \"Not enough recent history; using safe fallback.\"\n    else:",
+        "detail": "app.sensor_inference",
+        "documentation": {}
+    },
+    {
+        "label": "forecast_moving_average",
+        "kind": 2,
+        "importPath": "app.sensor_inference",
+        "description": "app.sensor_inference",
+        "peekOfCode": "def forecast_moving_average(recent_values: List[float], horizon_minutes: int = 15) -> Dict[str, Any]:\n    if not recent_values:\n        raise ValueError(\"recent_values must not be empty\")\n    window = recent_values[-min(5, len(recent_values)):]\n    predicted = sum(window) / len(window)\n    last_value = recent_values[-1]\n    delta = predicted - last_value\n    return {\n        \"model_output\": {\n            \"predicted_value\": round(float(predicted), 6),",
+        "detail": "app.sensor_inference",
+        "documentation": {}
+    },
+    {
+        "label": "risk_from_forecast",
+        "kind": 2,
+        "importPath": "app.sensor_inference",
+        "description": "app.sensor_inference",
+        "peekOfCode": "def risk_from_forecast(predicted_value: float, warning_threshold: float, high_threshold: float) -> Dict[str, Any]:\n    if predicted_value >= high_threshold:\n        risk_level = \"HIGH\"\n        recommendation = \"REQUIRE_HUMAN_CHECK_BEFORE_ACTUATOR_CONTROL\"\n    elif predicted_value >= warning_threshold:\n        risk_level = \"WARNING\"\n        recommendation = \"IMPROVE_MONITORING_OR_PREPARE_ACTION\"\n    else:\n        risk_level = \"NORMAL\"\n        recommendation = \"CONTINUE_MONITORING\"",
+        "detail": "app.sensor_inference",
+        "documentation": {}
+    },
+    {
+        "label": "VisionClassifier",
+        "kind": 6,
+        "importPath": "app.vision_inference",
+        "description": "app.vision_inference",
+        "peekOfCode": "class VisionClassifier:\n    \"\"\"Lightweight ONNX SqueezeNet image classifier for ImageNet-1K.\n    This project deliberately uses a small ONNX model for the deploy stage.\n    Students first learn normal framework-specific model formats in the lab\n    document, then see why a portable inference format such as ONNX is useful\n    when the model has to run inside a Dockerized service.\n    \"\"\"\n    def __init__(self, model_path: str, labels_path: str):\n        self.model_path = Path(model_path)\n        self.labels_path = Path(labels_path)",
+        "detail": "app.vision_inference",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_LABELS",
+        "kind": 5,
+        "importPath": "app.vision_inference",
+        "description": "app.vision_inference",
+        "peekOfCode": "DEFAULT_LABELS = [f\"class_{i}\" for i in range(1000)]\nclass VisionClassifier:\n    \"\"\"Lightweight ONNX SqueezeNet image classifier for ImageNet-1K.\n    This project deliberately uses a small ONNX model for the deploy stage.\n    Students first learn normal framework-specific model formats in the lab\n    document, then see why a portable inference format such as ONNX is useful\n    when the model has to run inside a Dockerized service.\n    \"\"\"\n    def __init__(self, model_path: str, labels_path: str):\n        self.model_path = Path(model_path)",
+        "detail": "app.vision_inference",
+        "documentation": {}
+    },
+    {
+        "label": "download_first",
+        "kind": 2,
+        "importPath": "scripts.download_vision_model",
+        "description": "scripts.download_vision_model",
+        "peekOfCode": "def download_first(urls, dest: Path) -> None:\n    last_exc = None\n    for url in urls:\n        try:\n            print(f\"Downloading {url}\\n -> {dest}\")\n            urlretrieve(url, dest)\n            if dest.exists() and dest.stat().st_size > 1024:\n                print(f\"OK: {dest} ({dest.stat().st_size / 1024 / 1024:.2f} MB)\")\n                return\n        except Exception as exc:",
+        "detail": "scripts.download_vision_model",
+        "documentation": {}
+    },
+    {
+        "label": "normalize_labels",
+        "kind": 2,
+        "importPath": "scripts.download_vision_model",
+        "description": "scripts.download_vision_model",
+        "peekOfCode": "def normalize_labels(path: Path) -> None:\n    text = path.read_text(encoding=\"utf-8\", errors=\"ignore\").strip()\n    if text.startswith(\"[\"):\n        import json\n        labels = json.loads(text)\n        path.write_text(\"\\n\".join(labels) + \"\\n\", encoding=\"utf-8\")\ndef main() -> int:\n    parser = argparse.ArgumentParser(description=\"Download lightweight SqueezeNet ONNX model and ImageNet labels.\")\n    parser.add_argument(\"--out-dir\", default=\"models/vision\")\n    args = parser.parse_args()",
+        "detail": "scripts.download_vision_model",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "scripts.download_vision_model",
+        "description": "scripts.download_vision_model",
+        "peekOfCode": "def main() -> int:\n    parser = argparse.ArgumentParser(description=\"Download lightweight SqueezeNet ONNX model and ImageNet labels.\")\n    parser.add_argument(\"--out-dir\", default=\"models/vision\")\n    args = parser.parse_args()\n    out_dir = Path(args.out_dir)\n    out_dir.mkdir(parents=True, exist_ok=True)\n    model_path = out_dir / \"squeezenet1.1-7.onnx\"\n    labels_path = out_dir / \"imagenet_classes.txt\"\n    if not model_path.exists():\n        download_first(MODEL_URLS, model_path)",
+        "detail": "scripts.download_vision_model",
+        "documentation": {}
+    },
+    {
+        "label": "MODEL_URLS",
+        "kind": 5,
+        "importPath": "scripts.download_vision_model",
+        "description": "scripts.download_vision_model",
+        "peekOfCode": "MODEL_URLS = [\n    # GitHub ONNX Model Zoo LFS/raw mirror. Model size is about 4.73 MB.\n    \"https://github.com/onnx/models/raw/main/validated/vision/classification/squeezenet/model/squeezenet1.1-7.onnx\",\n    # Fallback: historical raw URL sometimes works depending on repository changes.\n    \"https://github.com/onnx/models/raw/master/validated/vision/classification/squeezenet/model/squeezenet1.1-7.onnx\",\n]\nLABEL_URLS = [\n    \"https://raw.githubusercontent.com/pytorch/hub/master/imagenet_classes.txt\",\n    \"https://raw.githubusercontent.com/anishathalye/imagenet-simple-labels/master/imagenet-simple-labels.json\",\n]",
+        "detail": "scripts.download_vision_model",
+        "documentation": {}
+    },
+    {
+        "label": "LABEL_URLS",
+        "kind": 5,
+        "importPath": "scripts.download_vision_model",
+        "description": "scripts.download_vision_model",
+        "peekOfCode": "LABEL_URLS = [\n    \"https://raw.githubusercontent.com/pytorch/hub/master/imagenet_classes.txt\",\n    \"https://raw.githubusercontent.com/anishathalye/imagenet-simple-labels/master/imagenet-simple-labels.json\",\n]\ndef download_first(urls, dest: Path) -> None:\n    last_exc = None\n    for url in urls:\n        try:\n            print(f\"Downloading {url}\\n -> {dest}\")\n            urlretrieve(url, dest)",
+        "detail": "scripts.download_vision_model",
+        "documentation": {}
+    },
+    {
+        "label": "client",
+        "kind": 5,
+        "importPath": "scripts.smoke_test_local",
+        "description": "scripts.smoke_test_local",
+        "peekOfCode": "client = TestClient(app)\nchecks = []\nchecks.append((\"GET /health\", client.get(\"/health\")))\nchecks.append((\"GET /model-info\", client.get(\"/model-info\")))\nchecks.append((\"POST /detect-anomaly\", client.post(\"/detect-anomaly\", json={\n    \"target\": \"temperature\",\n    \"current_value\": 34.0,\n    \"recent_values\": [27.1, 27.3, 27.2, 27.4, 27.5],\n    \"threshold_z\": 2.5\n})))",
+        "detail": "scripts.smoke_test_local",
+        "documentation": {}
+    },
+    {
+        "label": "checks",
+        "kind": 5,
+        "importPath": "scripts.smoke_test_local",
+        "description": "scripts.smoke_test_local",
+        "peekOfCode": "checks = []\nchecks.append((\"GET /health\", client.get(\"/health\")))\nchecks.append((\"GET /model-info\", client.get(\"/model-info\")))\nchecks.append((\"POST /detect-anomaly\", client.post(\"/detect-anomaly\", json={\n    \"target\": \"temperature\",\n    \"current_value\": 34.0,\n    \"recent_values\": [27.1, 27.3, 27.2, 27.4, 27.5],\n    \"threshold_z\": 2.5\n})))\nchecks.append((\"POST /forecast\", client.post(\"/forecast\", json={",
+        "detail": "scripts.smoke_test_local",
+        "documentation": {}
+    },
+    {
+        "label": "all_ok",
+        "kind": 5,
+        "importPath": "scripts.smoke_test_local",
+        "description": "scripts.smoke_test_local",
+        "peekOfCode": "all_ok = True\nfor name, response in checks:\n    ok = response.status_code in (200, 503)\n    print(name, response.status_code, \"PASS\" if ok else \"FAIL\")\n    if not ok:\n        print(response.text)\n        all_ok = False\nif not all_ok:\n    raise SystemExit(1)\nprint(\"LOCAL_PIPELINE_TEST_PASS\")",
+        "detail": "scripts.smoke_test_local",
+        "documentation": {}
+    },
+    {
+        "label": "test_health",
+        "kind": 2,
+        "importPath": "tests.test_api_local",
+        "description": "tests.test_api_local",
+        "peekOfCode": "def test_health():\n    r = client.get(\"/health\")\n    assert r.status_code == 200\n    assert r.json()[\"service_status\"] == \"ok\"\ndef test_forecast():\n    r = client.post(\"/forecast\", json={\"recent_values\": [1, 2, 3, 4, 5], \"horizon_minutes\": 15})\n    assert r.status_code == 200\n    assert \"predicted_value\" in r.json()[\"model_output\"]\ndef test_vision_info():\n    r = client.get(\"/vision/model-info\")",
+        "detail": "tests.test_api_local",
+        "documentation": {}
+    },
+    {
+        "label": "test_forecast",
+        "kind": 2,
+        "importPath": "tests.test_api_local",
+        "description": "tests.test_api_local",
+        "peekOfCode": "def test_forecast():\n    r = client.post(\"/forecast\", json={\"recent_values\": [1, 2, 3, 4, 5], \"horizon_minutes\": 15})\n    assert r.status_code == 200\n    assert \"predicted_value\" in r.json()[\"model_output\"]\ndef test_vision_info():\n    r = client.get(\"/vision/model-info\")\n    assert r.status_code == 200\n    assert r.json()[\"task\"] == \"image_classification\"\ndef test_image_demo_page():\n    r = client.get(\"/classify-image-demo\")",
+        "detail": "tests.test_api_local",
+        "documentation": {}
+    },
+    {
+        "label": "test_vision_info",
+        "kind": 2,
+        "importPath": "tests.test_api_local",
+        "description": "tests.test_api_local",
+        "peekOfCode": "def test_vision_info():\n    r = client.get(\"/vision/model-info\")\n    assert r.status_code == 200\n    assert r.json()[\"task\"] == \"image_classification\"\ndef test_image_demo_page():\n    r = client.get(\"/classify-image-demo\")\n    assert r.status_code == 200\n    assert \"Upload ảnh\" in r.text\n    assert \"classify-image-annotated\" in r.text",
+        "detail": "tests.test_api_local",
+        "documentation": {}
+    },
+    {
+        "label": "test_image_demo_page",
+        "kind": 2,
+        "importPath": "tests.test_api_local",
+        "description": "tests.test_api_local",
+        "peekOfCode": "def test_image_demo_page():\n    r = client.get(\"/classify-image-demo\")\n    assert r.status_code == 200\n    assert \"Upload ảnh\" in r.text\n    assert \"classify-image-annotated\" in r.text",
+        "detail": "tests.test_api_local",
+        "documentation": {}
+    },
+    {
+        "label": "client",
+        "kind": 5,
+        "importPath": "tests.test_api_local",
+        "description": "tests.test_api_local",
+        "peekOfCode": "client = TestClient(app)\ndef test_health():\n    r = client.get(\"/health\")\n    assert r.status_code == 200\n    assert r.json()[\"service_status\"] == \"ok\"\ndef test_forecast():\n    r = client.post(\"/forecast\", json={\"recent_values\": [1, 2, 3, 4, 5], \"horizon_minutes\": 15})\n    assert r.status_code == 200\n    assert \"predicted_value\" in r.json()[\"model_output\"]\ndef test_vision_info():",
+        "detail": "tests.test_api_local",
+        "documentation": {}
+    }
+]

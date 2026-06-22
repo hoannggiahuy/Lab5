@@ -1,0 +1,4 @@
+timestamp_utc,endpoint,target,status,summary
+2026-06-09T00:51:06.616412+00:00,/detect-anomaly,temperature,ok,HIGH
+2026-06-09T00:51:06.621998+00:00,/forecast,co2,ok,874.0
+2026-06-09T00:51:17.189872+00:00,/forecast,co2,ok,3.0

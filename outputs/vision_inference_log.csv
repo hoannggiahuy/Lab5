@@ -1,0 +1,2 @@
+timestamp_utc,endpoint,filename,content_type,status,top1_class,top1_confidence,inference_time_ms
+2026-06-09T00:51:10.061622+00:00,/classify-image,classroom_object.jpg,image/jpeg,ok,garter snake,0.33145,19.368

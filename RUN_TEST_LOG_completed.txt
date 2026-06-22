@@ -1,0 +1,13 @@
+GET /health 200 PASS
+GET /model-info 200 PASS
+POST /detect-anomaly 200 PASS
+POST /forecast 200 PASS
+GET /vision/model-info 200 PASS
+GET /classify-image-demo 200 PASS
+LOCAL_PIPELINE_TEST_PASS
+POST /classify-image 200 PASS
+TOP5 [{'rank': 1, 'class_id': 57, 'class_name': 'garter snake', 'confidence': 0.33145}, {'rank': 2, 'class_id': 847, 'class_name': 'tank', 'confidence': 0.091619}, {'rank': 3, 'class_id': 564, 'class_name': 'four-poster', 'confidence': 0.060503}, {'rank': 4, 'class_id': 220, 'class_name': 'Sussex spaniel', 'confidence': 0.05602}, {'rank': 5, 'class_id': 152, 'class_name': 'Japanese spaniel', 'confidence': 0.034932}]
+POST /classify-image-annotated 200 PASS
+saved outputs/annotated_result.png 15121 bytes
+....                                                                     [100%]
+4 passed in 2.00s
